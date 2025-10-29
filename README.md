@@ -22,7 +22,7 @@ Estudante de Defesa Cibernetica no Polo Estacio Piumhi MG . Formação tecnica e
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mourafuseti&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
 
-# **SCANFULL v6.2**  
+# **SCANFULL v5.0**  
 **Ferramenta de Reconhecimento e Pentest OSINT**  
 **Criado por Leonardo de Moura Fuseti**  
 *Copyright 2025 – All Rights Reserved*
